@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+langchain>=1,<2
+langchain-community
+langchain-openrouter
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+pypdf
+google-search-results
+requests
